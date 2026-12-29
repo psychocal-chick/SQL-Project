@@ -1,0 +1,10 @@
+/minisql
+/ref-tests
+/try-minisql
+/lab-tests
+/sanitized-tests
+*.exe
+*.msq
+/data/
+/demo-db-*/
+/build/
