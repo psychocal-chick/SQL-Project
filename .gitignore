@@ -1,10 +1,13 @@
-/minisql
-/ref-tests
-/try-minisql
-/lab-tests
-/sanitized-tests
+# 本机编辑器配置和个人练习
+/.vscode/
+/CppPractice/
+
+# C++ 编译产物
 *.exe
+*.o
+*.obj
+*.out
+
+# 运行时数据
 *.msq
 /data/
-/demo-db-*/
-/build/
